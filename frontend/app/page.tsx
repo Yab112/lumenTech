@@ -8,6 +8,7 @@ import { TestimonialsSection } from "@/components/sections/testimonials-section"
 import { TeamSection } from "@/components/sections/team-section";
 import { ContactSection } from "@/components/sections/contact-section";
 import { FooterSection } from "@/components/sections/footer-section";
+import CalendlyEmbed from "@/components/sections/CalendlyWidget";
 import { CursorTrail } from "@/components/ui/cursor-trail";
 import { StatusBar } from "@/components/ui/status-bar";
 import { FloatingActions } from "@/components/ui/floating-actions";
@@ -48,6 +49,7 @@ export default function LumenTechWebsite() {
         <TestimonialsSection />
         <TeamSection />
         <ContactSection scrollToSection={scrollToSection} />
+        <CalendlyEmbed />
         <FooterSection />
       </div>
       {/* <FloatingDock
