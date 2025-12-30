@@ -129,12 +129,12 @@ export function ApplicationForm({
           toast.error("Job information is required");
           return;
         }
-        await submitApplication({
-          jobId: job.id,
-          ...formData,
+      await submitApplication({
+        jobId: job.id,
+        ...formData,
           resume: finalResume,
           coverLetter: finalCoverLetter || formData.coverLetter,
-        });
+      });
       }
       toast.success("Application submitted successfully!");
       onSuccess();
@@ -267,16 +267,16 @@ export function ApplicationForm({
               </div>
             )}
             <div className="text-sm text-muted-foreground text-center">OR</div>
-            <Textarea
-              id="resume"
-              name="resume"
-              placeholder="Paste your resume text or provide a URL to your resume"
-              value={formData.resume}
-              onChange={handleChange}
-              rows={4}
+          <Textarea
+            id="resume"
+            name="resume"
+            placeholder="Paste your resume text or provide a URL to your resume"
+            value={formData.resume}
+            onChange={handleChange}
+            rows={4}
               disabled={uploading || loading}
               className="focus-visible:ring-0 focus-visible:ring-offset-0 focus:ring-0 focus:outline-none"
-            />
+          />
           </div>
         </div>
 
@@ -326,16 +326,16 @@ export function ApplicationForm({
               </div>
             )}
             <div className="text-sm text-muted-foreground text-center">OR</div>
-            <Textarea
-              id="coverLetter"
-              name="coverLetter"
-              placeholder="Tell us why you're interested in this position..."
-              value={formData.coverLetter}
-              onChange={handleChange}
-              rows={4}
+          <Textarea
+            id="coverLetter"
+            name="coverLetter"
+            placeholder="Tell us why you're interested in this position..."
+            value={formData.coverLetter}
+            onChange={handleChange}
+            rows={4}
               disabled={uploading || loading}
               className="focus-visible:ring-0 focus-visible:ring-offset-0 focus:ring-0 focus:outline-none"
-            />
+          />
           </div>
         </div>
 

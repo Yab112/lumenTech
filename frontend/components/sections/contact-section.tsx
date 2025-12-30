@@ -48,7 +48,7 @@ export function ContactSection({ scrollToSection }: ContactSectionProps) {
   const [isSubmitting, setIsSubmitting] = useState<boolean>(false);
 
   const handleEmailClick = () => {
-    window.location.href = "mailto:eshetieyabibal@gmail.com";
+    window.location.href = "mailto:lumenaddis@gmail.com";
   };
 
   const handlePhoneClick = () => {
@@ -123,7 +123,7 @@ export function ContactSection({ scrollToSection }: ContactSectionProps) {
     {
       icon: Mail,
       title: "Email",
-      info: "eshetieyabibal@gmail.com",
+      info: "lumenaddis@gmail.com",
       description: "Send us an email anytime",
       action: handleEmailClick,
     },
