@@ -52,7 +52,7 @@ export function ContactSection({ scrollToSection }: ContactSectionProps) {
   };
 
   const handlePhoneClick = () => {
-    window.location.href = "tel:+251962473792";
+    window.location.href = "tel:+251918752015";
   };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -130,7 +130,7 @@ export function ContactSection({ scrollToSection }: ContactSectionProps) {
     {
       icon: Phone,
       title: "Phone",
-      info: "+251 962 473 792",
+      info: "+251 91 875 2015",
       description: "Mon-Fri from 8am to 6pm",
       action: handlePhoneClick,
     },
@@ -234,7 +234,7 @@ export function ContactSection({ scrollToSection }: ContactSectionProps) {
                         name="phoneNumber"
                         value={formData.phoneNumber}
                         onChange={handleInputChange}
-                        placeholder="+251 962 473 792"
+                        placeholder="+251 91 875 2015"
                         className="h-10 sm:h-12 border-slate-300 dark:border-slate-600 focus:border-blue-500 focus:ring-blue-500 rounded-lg transition-all duration-200 text-sm"
                       />
                     </div>
@@ -320,23 +320,20 @@ export function ContactSection({ scrollToSection }: ContactSectionProps) {
                 </div>
               </div>
             ))}
-            <div className="relative overflow-hidden rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 transition-all duration-300 p-4 sm:p-6 flex items-center">
+            <div
+              onClick={() => scrollToSection("book-me")}
+              className="relative overflow-hidden rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 transition-all duration-300 p-4 sm:p-6 flex items-center cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-700 group"
+            >
               <div className="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center mr-3 sm:mr-4">
-                <Rocket className="w-5 h-5 sm:w-6 sm:h-6 text-blue-600 dark:text-blue-400" />
+                <Rocket className="w-5 h-5 sm:w-6 sm:h-6 text-blue-600 dark:text-blue-400 group-hover:scale-110 transition-transform" />
               </div>
               <div>
-                <h4 className="font-bold text-slate-900 dark:text-white text-base sm:text-lg mb-1">
+                <h4 className="font-bold text-slate-900 dark:text-white text-base sm:text-lg mb-1 group-hover:text-blue-600 transition-colors">
                   Book a Meeting
                 </h4>
                 <p className="text-slate-500 dark:text-slate-400 text-xs sm:text-sm">
                   Schedule a meeting{" "}
-                  <a
-                    href="#book-me"
-                    className="text-blue-600 hover:underline font-medium"
-                  >
-                    here
-                  </a>
-                  .
+                  <span className="text-blue-600 font-medium">here</span>.
                 </p>
               </div>
             </div>
